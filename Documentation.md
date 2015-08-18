@@ -22,7 +22,7 @@ Searching for a word or phrase using Urban10 is incredibly easy!
 
 To break this down, 
 
-we first create a new instance of the UrbanDictionary class, in this case the constructor doesn't take any arguments. Next we call the `UrbanDictionary.FindWord` function, this takes a 'string' as an argument. The `string` is the word or phrase you want to search, we store it in a variable and then set the variable to the `ListView.ItemSource` property. We can do this directly since the `UrbanDictionary.FindWord` function returns a list and we can just bind properties to it.
+we first create a new instance of the UrbanDictionary class, in this case the constructor doesn't take any arguments. Next we call the `UrbanDictionary.FindWord` function, this takes a `string` as an argument. The `string` is the word or phrase you want to search, we store it in a variable and then set the variable to the `ListView.ItemSource` property. We can do this directly since the `UrbanDictionary.FindWord` function returns a list and we can just bind properties to it.
 
 ###UrbanDictionary.FindWord in detail
 This returns a List. Whats exactly in the list?
